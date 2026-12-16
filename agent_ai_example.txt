@@ -214,3 +214,21 @@ melspectogram.mmx
 PrivateMode AI ---
 
 AI Pair Programming ---
+
+https://ds.ossu.dev/ --- Open Source Society University DATA Science Course
+https://labex.io/learn --- Free Courses
+https://ocw.mit.edu/ --- Free Courses from MIT
+https://www.aitmpl.com/ --- AI Templates
+https://github.com/alishahryar1/free-claude-code --- Free Claude Code
+https://github.com/THU-MAIC/OpenMAIC --- Turning any course into interactive AI model (Self hosted)
+https://github.com/mjwsolo/localcode --- Full agentic software development into local mac
+https://github.com/affaan-m/ECC --- ECC is an open-source performance optimization system for AI coding agents, bringing structured skills, persistent memory, and research-first workflows.
+https://github.com/multica-ai/multica --- Multica is a source-available, self-hostable workspace where humans and AI coding agents collaborate on a shared task board without vendor lock-in.
+https://github.com/msitarzewski/agency-agents --- The Agency: AI Specialists Ready to Transform Your Workflow
+https://github.com/career-ops-hq/career-ops --- career-ops is an open-source AI job search agent and Claude Code plugin that runs locally in Codex, OpenCode, and other AI CLIs—helping you evaluate roles and tailor applications while you keep full control.
+https://github.com/Jakeschincariol/instagram-agent-skill --- What if an AI could run your entire Instagram without sounding like a robot? This open-source repo gives Claude thirteen specialized skills to plan reels, score twenty-six viral hook formulas, and lint captions.
+https://github.com/lobehub/lobehub --- LobeHub connects your IM apps, models, and workflows into one self-hostable AI agent workspace where agents read context, run tasks in parallel, and improve from your feedback.
+https://github.com/OpenSelena/libreget -- Open Source Download Manager
+EspoCRM --- FREE Sales CRM --- https://github.com/espocrm/espocrm
+
+

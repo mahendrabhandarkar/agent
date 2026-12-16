@@ -52,3 +52,16 @@ TRMs [Tiny Recursion Model] --- 7 billion parameters --- <br />
 vLLM - https://docs.vllm.ai/en/latest/ - stands for virtual large language model, is a library of open source code maintained by the vLLM community. It helps large language models (LLMs) perform calculations more efficiently and at scale.
 Tornado vm - https://www.youtube.com/watch?v=2peFTUktkuY --- 
 Canva can also be integrated. Used for PPT creation using AI and Skills. Notion -- Tool used for presentation.
+https://github.com/ripienaar/free-for-dev --- Free for dev.
+
+1. Jeff Su · AI Agents, Clearly Explained: https://www.youtube.com/watch?v=FwOTs4UxQS4
+2. Stanford Online · Agentic AI webinar (start at 11:01 if you know the basics): https://www.youtube.com/watch?v=kJLiOGle3Lw
+3. Andrew Ng · What's next for AI agentic workflows: https://www.youtube.com/watch?v=sal78ACtGTc
+4. Anthropic (Barry Zhang) · How We Build Effective Agents: https://www.youtube.com/watch?v=D7_ipDqhtwk
+5. Microsoft · AI Agents for Beginners, lessons 1–10: https://www.youtube.com/watch?v=OhI005_aJkA
+6. Tech With Tim · How AI Agents Actually Work: https://www.youtube.com/watch?v=HzGOWq5UyjY
+7. NetworkChuck · Learn MCP (type along 4:06–19:05): https://www.youtube.com/watch?v=GuTcle5edjk
+8. Anthropic (Zhang & Murag) · Don't Build Agents, Build Skills: https://www.youtube.com/watch?v=CEvIs9y1uog
+9. Dex Horthy · 12-Factor Agents: https://www.youtube.com/watch?v=8kMaTybvDUw
+10. Andrej Karpathy · From Vibe Coding to Agentic Engineering: https://www.youtube.com/watch?v=96jN2OCOfLs
+Heads up on stop 5: the lessons and code are free on GitHub, but running the code now needs an Azure account (the samples run on Microsoft Foundry). Andrew Ng's 48% / 67% numbers are from his 2024 talk.
